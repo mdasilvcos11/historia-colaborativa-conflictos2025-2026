@@ -1,3 +1,5 @@
 Repositorio de prueba para el juego Wordle en consola Java.
 Incluye clases para generar palabras, mostrar colores y evaluar intentos.
 Proyecto educativo para practicar programación orientada a objetos.
+
+Estamos haciendo el desarrollo de este texto en github.
